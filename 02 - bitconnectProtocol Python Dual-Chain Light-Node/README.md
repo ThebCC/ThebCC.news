@@ -2,12 +2,6 @@
 
 Watch-only, zero-RPC, RAM-only Python P2P header and inventory (`inv`) probe for **BCC** and **BCCX**, built without full-chain disk indexers or C++ dependencies.
 
-## Screenshots
-
-| Dashboard Live |
-| :---: |
-| ![ Dashboard Live](screenshots/dashboard-live.PNG) |
-
 ## What Has Been Verified
 
 * **Live P2P Handshake & Framing**
