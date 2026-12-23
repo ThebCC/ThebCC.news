@@ -46,7 +46,7 @@ python .\light_headers_probe.py --chain bccx --host chainconnect.network --port 
 python .\light_headers_probe.py --chain bcc --host chainconnect.network --port 9239 --hash-mode scrypt --watch 15 --diag
 ```
 
-## Next Steps for Tomorrow
+## Next Steps
 
 1. Run a multi-batch crawl on `BCCX` (`33089`) to confirm stepping past `2000` headers.
 2. Add a `--max-headers` / stop-at-tip guard and tighten duplicate-batch detection beyond endpoint signatures.
